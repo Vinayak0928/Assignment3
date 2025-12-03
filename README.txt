@@ -26,9 +26,9 @@ Animated ground effect
 Clear screen redraw for animation
 
 
-3. Code Structure Breakdown**
+3. Code Structure Breakdown
 
-3.1 Headers Used**
+3.1 Headers Used
 
 stdio.h – Input/output
 conio.h – Keyboard input (_kbhit() & _getch())
